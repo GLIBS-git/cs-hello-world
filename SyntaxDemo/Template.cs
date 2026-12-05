@@ -7,5 +7,10 @@ namespace SyntaxDemo
             // Uncomment the test you want to run:
             
         }
+        public static void Test()
+        {
+            Console.WriteLine("====== Test description ======");
+            
+        }
     }
 }
