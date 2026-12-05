@@ -8,9 +8,9 @@ namespace cs_hello_world
         {
             // Uncomment the test you want to run:
             //ConsoleDemo.Menu();
-            //Operators.Menu();
+            Operators.Menu();
             //RegExDemo.Menu();
-            Types.Menu();
+            //Types.Menu();
         }
     }
 }

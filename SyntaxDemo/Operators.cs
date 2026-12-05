@@ -15,6 +15,14 @@ namespace SyntaxDemo
             Console.WriteLine(Convert.ToString(0b1010 ^ 0b0010, 2)); // 1000
             Console.WriteLine(Convert.ToString(0b1010 << 2, 2)); // 101000
             Console.WriteLine(Convert.ToString(0b1010 >> 2, 2)); // 10
+            Console.WriteLine("==== Left shifting circling: ====");
+            Console.WriteLine(Convert.ToString(1U, 2)); // 1
+            Console.WriteLine(Convert.ToString(1U << 1, 2)); // 10
+            Console.WriteLine(Convert.ToString(1U << 30, 2)); // 1000000000000000000000000000000
+            Console.WriteLine(Convert.ToString(1U << 31, 2)); // 10000000000000000000000000000000
+            Console.WriteLine(Convert.ToString(1U << 32, 2)); // 1
+            Console.WriteLine(Convert.ToString(1U >> 1, 2)); // 0
+            Console.WriteLine(Convert.ToString(1U >> 2, 2)); // 0
         }
     }
 }
