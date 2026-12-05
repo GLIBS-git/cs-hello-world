@@ -6,19 +6,29 @@ namespace SyntaxDemo
         {
             // Uncomment the test you want to run:
             //Types.BooleanType();
-            Types.NumberLiterals();
+            //Types.NumericFunctions();
+            //Types.NumericLiterals();
+            Types.NumbersConversion();
             //Types.StringFormatting();
             //Types.StringLiterals();
         }
         public static void BooleanType()
         {
+            Console.WriteLine("====== Boolean types ======");
             bool t = true;
             bool f = false;
             Console.WriteLine(t); // True
             Console.WriteLine(f); // False
         }
-        public static void NumberLiterals()
+        public static void NumericFunctions()
         {
+            Console.WriteLine("====== Numeric functions ======");
+            Console.WriteLine(double.Floor(123.11)); // 123
+            Console.WriteLine(double.Ceiling(123.11)); // 124
+        }
+        public static void NumericLiterals()
+        {
+            Console.WriteLine("====== Numeric literals ======");
             Console.WriteLine(0b1100); // 12
             Console.WriteLine(0b_0000_1110); // 14
             Console.WriteLine(0b00001111); // 15
@@ -43,12 +53,28 @@ namespace SyntaxDemo
             Console.WriteLine(d.GetType().Name); // Double
             Console.WriteLine(10UL.GetType() == typeof(ulong)); // True
             Console.WriteLine(10UL.GetType() == typeof(long)); // False
-            var dc = 1.111D;
-            Console.WriteLine(dc.GetType()); // System.Double    
-            Console.WriteLine(dc.GetType().Name); // Double
+            var d2 = 1.111D;
+            Console.WriteLine(d2.GetType()); // System.Double    
+            Console.WriteLine(d2.GetType().Name); // Double
+            var m = 1.111M;
+            Console.WriteLine(m.GetType()); // System.Decimal    
+            Console.WriteLine(m.GetType().Name); // Decimal
+        }
+        public static void NumbersConversion()
+        {
+            Console.WriteLine("====== Number conversion ======");
+            int i = 10;
+            double d = (double)i;
+            Console.WriteLine(i); // 10
+            Console.WriteLine(d); // 10
+            d = 10.5;
+            i = (int)d;
+            Console.WriteLine(d); // 10.5
+            Console.WriteLine(i); // 10
         }
         public static void StringFormatting()
         {
+            Console.WriteLine("====== String formatting ======");
             Console.WriteLine("Test text!"); // Test text!
             Console.WriteLine($"1 + 1 = {1 + 1}"); // 1 + 1 = 2
             int a = 2;
