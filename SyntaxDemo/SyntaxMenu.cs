@@ -1,13 +1,15 @@
 using SyntaxDemo;
+
 namespace cs_hello_world
 {
-    public class SyntaxDemo
+    public class SyntaxMenu
     {
         public static void Menu()
         {
             // Uncomment the test you want to run:
             //ConsoleDemo.Menu();
-            RegExDemo.Menu();
+            Operators.Menu();
+            //RegExDemo.Menu();
             //Types.Menu();
         }
     }

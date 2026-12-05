@@ -2,12 +2,12 @@ using System.Text.RegularExpressions;
 
 namespace SyntaxDemo
 {
-    public class RegExDemo
+    public class RegEx
     {
         public static void Menu()
         {
             // Uncomment the test you want to run:
-            MatchFunction();
+            RegEx.MatchFunction();
         }
         public static void MatchFunction()
         {
