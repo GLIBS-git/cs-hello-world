@@ -15,6 +15,26 @@ namespace SyntaxDemo
             Console.WriteLine(0b_0000_1110); // 14
             Console.WriteLine(0b00001111); // 15
             Console.WriteLine(0xFF); // 255
+            var i = 10; // 10
+            Console.WriteLine(i.GetType()); // System.Int32
+            Console.WriteLine(i.GetType().Name); // Int32
+            var ui = 10U; // 10
+            Console.WriteLine(ui.GetType()); // System.UInt32
+            Console.WriteLine(ui.GetType().Name); // UInt32
+            var l = 10L; // 10
+            Console.WriteLine(l.GetType()); // System.Int64
+            Console.WriteLine(l.GetType().Name); // Int64
+            var ul = 10UL; // 10
+            Console.WriteLine(ul.GetType()); // System.UInt64
+            Console.WriteLine(ul.GetType().Name); // UInt64
+            var f = 10.0f; // 10
+            Console.WriteLine(f.GetType()); // Single  
+            Console.WriteLine(f.GetType().Name); // Single  
+            var d = 10.0; // 10
+            Console.WriteLine(d.GetType()); // System.Double    
+            Console.WriteLine(d.GetType().Name); // Double
+            Console.WriteLine(10UL.GetType() == typeof(ulong)); // True
+            Console.WriteLine(10UL.GetType() == typeof(long)); // False
         }
         public static void StringFormatting()
         {
@@ -37,15 +57,17 @@ namespace SyntaxDemo
             string s = @"Raw string: C:\python\name.txt"; // \ does not work as escape symbol
             Console.WriteLine(s); // Raw string: C:\python\name.txt          
             s = @"Multiline text not comfortable 1!
-Multiline text not comfortable 2!";
+            Multiline text not comfortable 2!";
             Console.WriteLine(s); // Multiline text not comfortable 1!
-                                  // Multiline text not comfortable 2!
+                                  //             Multiline text not comfortable 2!
             s = """
                 Multiline text more comfortable 1!
                 Multiline text more comfortable 2!
+                "Test"
                 """;
             Console.WriteLine(s); // Multiline text more comfortable 1!
                                   // Multiline text more comfortable 2!
+                                  // "Test"
         } 
     }
 }
