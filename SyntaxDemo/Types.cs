@@ -5,9 +5,17 @@ namespace SyntaxDemo
         public static void Menu()
         {
             // Uncomment the test you want to run:
+            //Types.BooleanType();
             Types.NumberLiterals();
             //Types.StringFormatting();
             //Types.StringLiterals();
+        }
+        public static void BooleanType()
+        {
+            bool t = true;
+            bool f = false;
+            Console.WriteLine(t); // True
+            Console.WriteLine(f); // False
         }
         public static void NumberLiterals()
         {
@@ -35,6 +43,9 @@ namespace SyntaxDemo
             Console.WriteLine(d.GetType().Name); // Double
             Console.WriteLine(10UL.GetType() == typeof(ulong)); // True
             Console.WriteLine(10UL.GetType() == typeof(long)); // False
+            var dc = 1.111D;
+            Console.WriteLine(dc.GetType()); // System.Double    
+            Console.WriteLine(dc.GetType().Name); // Double
         }
         public static void StringFormatting()
         {
