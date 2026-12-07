@@ -6,11 +6,12 @@ namespace SyntaxDemo
         {
             // Uncomment the test you want to run:
             //Types.BooleanType();
+            Types.Defaults();
             //Types.NumericFunctions();
             //Types.NumericLiterals();
             //Types.NumbersConversion();
             //Types.StringFormatting();
-            Types.StringFunctions();
+            //Types.StringFunctions();
             //Types.StringLiterals();
         }
         public static void BooleanType()
@@ -20,6 +21,14 @@ namespace SyntaxDemo
             bool f = false;
             Console.WriteLine(t); // True
             Console.WriteLine(f); // False
+        }
+        public static void Defaults()
+        {
+            Console.WriteLine("====== Defaults for different types ======");
+            Console.WriteLine((int)default); // 0
+            Console.WriteLine((double)default); // 0
+            Console.WriteLine((decimal)default); // 0
+            Console.WriteLine("|" + (string)default + "|"); // ||
         }
         public static void NumericFunctions()
         {
