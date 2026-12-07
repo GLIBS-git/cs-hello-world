@@ -8,8 +8,9 @@ namespace SyntaxDemo
             //Types.BooleanType();
             //Types.NumericFunctions();
             //Types.NumericLiterals();
-            Types.NumbersConversion();
+            //Types.NumbersConversion();
             //Types.StringFormatting();
+            Types.StringFunctions();
             //Types.StringLiterals();
         }
         public static void BooleanType()
@@ -86,6 +87,25 @@ namespace SyntaxDemo
             Console.WriteLine(Convert.ToString(12, 2)); // 1100
             Console.WriteLine($"{12:X2}"); // 0C
             Console.WriteLine($"{12:X4}"); // 000C
+        }
+        public static void StringFunctions()
+        {
+            Console.WriteLine("====== String functions ======");
+            string s = "Test string";
+            Console.WriteLine(s.Length); // 11
+            Console.WriteLine(s.ToUpper()); // TEST STRING
+            Console.WriteLine(s.ToLower()); // test string
+            Console.WriteLine(s.Contains("st")); // True
+            Console.WriteLine(s.Contains("St")); // False
+            Console.WriteLine(s.StartsWith("Te")); // True
+            Console.WriteLine(s.EndsWith("ng")); // True
+            Console.WriteLine(s.IndexOf("st")); // 2
+            Console.WriteLine(s.IndexOf("St")); // -1
+            Console.WriteLine(s[0]); // T
+            Console.WriteLine(s[2..5]); // st
+            Console.WriteLine(s[2..]); // st string
+            Console.WriteLine(s[..6]); // Test s
+            Console.WriteLine(s[^3..]); // ing
         }
         public static void StringLiterals()
         {

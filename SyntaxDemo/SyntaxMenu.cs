@@ -10,8 +10,8 @@ namespace cs_hello_world
             //ConsoleDemo.Menu();
             //Operators.Menu();
             //RegExDemo.Menu();
-            //Types.Menu();
-            YieldDemo.Menu();
+            Types.Menu();
+            //YieldDemo.Menu();
         }
     }
 }
