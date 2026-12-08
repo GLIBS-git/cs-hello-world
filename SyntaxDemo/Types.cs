@@ -8,9 +8,9 @@ namespace SyntaxDemo
             //Types.BooleanType();
             //Types.Defaults();
             //Types.NumericFunctions();
-            //Types.NumericLiterals();
+            Types.NumericLiterals();
             //Types.NumbersConversion();
-            Types.StringFormatting();
+            //Types.StringFormatting();
             //Types.StringFunctions();
             //Types.StringLiterals();
         }
@@ -69,6 +69,8 @@ namespace SyntaxDemo
             var m = 1.111M;
             Console.WriteLine(m.GetType()); // System.Decimal    
             Console.WriteLine(m.GetType().Name); // Decimal
+            // _ is just for readability
+            Console.WriteLine(10_000_000); // 10000000
         }
         public static void NumbersConversion()
         {
