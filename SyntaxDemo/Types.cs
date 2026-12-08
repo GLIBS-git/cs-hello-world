@@ -6,11 +6,11 @@ namespace SyntaxDemo
         {
             // Uncomment the test you want to run:
             //Types.BooleanType();
-            Types.Defaults();
+            //Types.Defaults();
             //Types.NumericFunctions();
             //Types.NumericLiterals();
             //Types.NumbersConversion();
-            //Types.StringFormatting();
+            Types.StringFormatting();
             //Types.StringFunctions();
             //Types.StringLiterals();
         }
@@ -96,6 +96,8 @@ namespace SyntaxDemo
             Console.WriteLine(Convert.ToString(12, 2)); // 1100
             Console.WriteLine($"{12:X2}"); // 0C
             Console.WriteLine($"{12:X4}"); // 000C
+            Console.WriteLine($"{2 * 2}"); // 4
+            Console.WriteLine($"{{2}} * {{2}}"); // {2} * {2}
         }
         public static void StringFunctions()
         {
