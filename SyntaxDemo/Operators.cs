@@ -5,7 +5,19 @@ namespace SyntaxDemo
         public static void Menu()
         {
             // Uncomment the test you want to run:
-            Operators.Bitwise();
+            Operators.Assignment();
+            //Operators.Bitwise();
+        }
+        public static void Assignment()
+        {
+            Console.WriteLine("==== Assignment operations: ====");
+            int a = 5;
+            a += 3; // a = a + 3
+            Console.WriteLine(a); // 8
+            int x;
+            int y = x = 10; // y = 10, y = x
+            Console.WriteLine(x); // 10
+            Console.WriteLine(y); // 10
         }
         public static void Bitwise()
         {
