@@ -5,7 +5,14 @@ namespace SyntaxDemo
         public static void Menu()
         {
             // Uncomment the test you want to run:
-            ConsoleDemo.Streams();
+            ConsoleDemo.ConsoleInput();
+            //ConsoleDemo.Streams();
+        }
+        public static void ConsoleInput()
+        {
+            Console.Write("Enter your name: ");
+            string name = Console.ReadLine();
+            Console.WriteLine($"Hello, {name}!");
         }
         public static void Streams()
         {
