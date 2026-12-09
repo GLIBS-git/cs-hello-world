@@ -10,12 +10,14 @@ namespace SyntaxDemo
         }
         public static void ConsoleInput()
         {
+            Console.WriteLine("==== Console input: ====");
             Console.Write("Enter your name: ");
-            string name = Console.ReadLine();
+            string? name = Console.ReadLine();
             Console.WriteLine($"Hello, {name}!");
         }
         public static void Streams()
         {
+            Console.WriteLine("==== Streams: ====");
             Console.WriteLine("Hello world!"); // stdout (default)
             Console.Out.WriteLine("Out: Hello world!"); // stdout (explicit)
             Console.Error.WriteLine("Error: Hello world!"); // stderr
