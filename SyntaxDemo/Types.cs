@@ -8,11 +8,11 @@ namespace SyntaxDemo
             //Types.BooleanType();
             //Types.Defaults();
             //Types.NumericFunctions();
-            Types.NumericLiterals();
+            //Types.NumericLiterals();
             //Types.NumbersConversion();
             //Types.StringFormatting();
             //Types.StringFunctions();
-            //Types.StringLiterals();
+            Types.StringLiterals();
         }
         public static void BooleanType()
         {
@@ -28,7 +28,7 @@ namespace SyntaxDemo
             Console.WriteLine((int)default); // 0
             Console.WriteLine((double)default); // 0
             Console.WriteLine((decimal)default); // 0
-            Console.WriteLine("|" + (string)default + "|"); // ||
+            Console.WriteLine("|" + (string)default! + "|"); // ||
         }
         public static void NumericFunctions()
         {
@@ -138,6 +138,10 @@ namespace SyntaxDemo
             Console.WriteLine(s); // Multiline text more comfortable 1!
                                   // Multiline text more comfortable 2!
                                   // "Test"
+            Console.WriteLine("\x78"); // x
+            Console.WriteLine("\x6C"); // l
+            Console.WriteLine("\u0078"); // x
+            Console.WriteLine("\u006C"); // l
         } 
     }
 }
