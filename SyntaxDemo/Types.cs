@@ -7,12 +7,14 @@ namespace SyntaxDemo
             // Uncomment the test you want to run:
             //Types.BooleanType();
             //Types.Defaults();
+            Types.Nulls();
             //Types.NumericFunctions();
             //Types.NumericLiterals();
             //Types.NumbersConversion();
             //Types.StringFormatting();
             //Types.StringFunctions();
-            Types.StringLiterals();
+            //Types.StringLiterals();
+            //Types.Variables();
         }
         public static void BooleanType()
         {
@@ -29,6 +31,17 @@ namespace SyntaxDemo
             Console.WriteLine((double)default); // 0
             Console.WriteLine((decimal)default); // 0
             Console.WriteLine("|" + (string)default! + "|"); // ||
+            Console.WriteLine(default(string) is null); // True
+            Console.WriteLine(default(string[]) is null); // True
+        }
+        public static void Nulls()
+        {
+            Console.WriteLine("====== Nulls ======");
+            string? s = null;
+            Console.WriteLine(s ?? "Default value"); // Default value
+            s ??= "Default value"; // if (s is null) s = "Default value";
+            Console.WriteLine(s); // Default value
+            
         }
         public static void NumericFunctions()
         {
@@ -143,5 +156,13 @@ namespace SyntaxDemo
             Console.WriteLine("\u0078"); // x
             Console.WriteLine("\u006C"); // l
         } 
+        public static void Variables()
+        {
+            Console.WriteLine("====== Variables ======");
+            const string SERV_ADDR = "TestSql";
+            //SERV_ADDR = "123"; // Compiler error
+            Console.WriteLine(SERV_ADDR);
+            //readonly string DbName = "TestDb"; // Compiler error
+        }
     }
 }
