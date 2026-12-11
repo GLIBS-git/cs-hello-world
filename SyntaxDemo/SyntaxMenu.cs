@@ -7,10 +7,11 @@ namespace cs_hello_world
         public static void Menu()
         {
             // Uncomment the test you want to run:
+            Arrays.Menu();
             //ConsoleDemo.Menu();
             //Operators.Menu();
             //RegExDemo.Menu();
-            Types.Menu();
+            //Types.Menu();
             //YieldDemo.Menu();
         }
     }
