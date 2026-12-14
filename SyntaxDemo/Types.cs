@@ -9,9 +9,9 @@ namespace SyntaxDemo
             //Types.Defaults();
             //Types.Nulls();
             //Types.NumericFunctions();
-            //Types.NumericLiterals();
+            Types.NumericLiterals();
             //Types.NumbersConversion();
-            Types.StringFormatting();
+            //Types.StringFormatting();
             //Types.StringFunctions();
             //Types.StringLiterals();
             //Types.Variables();
@@ -84,6 +84,19 @@ namespace SyntaxDemo
             Console.WriteLine(m.GetType().Name); // Decimal
             // _ is just for readability
             Console.WriteLine(10_000_000); // 10000000
+            // short & ushort are not default types, so you need to cast them
+            var s = (short)10; // 10
+            Console.WriteLine(s.GetType()); // System.Int16
+            Console.WriteLine(s.GetType().Name); // Int16
+            var us = (ushort)10; // 10
+            Console.WriteLine(us.GetType()); // System.UInt16
+            Console.WriteLine(us.GetType().Name); // UInt16
+            short s2 = (short)10; // 10
+            Console.WriteLine(s2.GetType()); // System.Int16
+            Console.WriteLine(s2.GetType().Name); // Int16
+            ushort us2 = (ushort)10; // 10
+            Console.WriteLine(us2.GetType()); // System.UInt16
+            Console.WriteLine(us2.GetType().Name); // UInt16
         }
         public static void NumbersConversion()
         {

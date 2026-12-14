@@ -26,7 +26,7 @@ namespace SyntaxDemo
             Console.WriteLine($"d8[3]: {d8[3]}"); // d8[3]: Three
             d8[3] = "Three (updated)";
             Console.WriteLine($"d8[3]: {d8[3]}"); // d8[3]: Three (updated)
-            Console.WriteLine(d8[9]); // This will throw the KeyNotFoundException exception
+            //Console.WriteLine(d8[9]); // This will throw the KeyNotFoundException exception
         }
         public static void Dict2()
         {
