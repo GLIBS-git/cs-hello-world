@@ -33,7 +33,8 @@ namespace SyntaxDemo
         public class MyString
         {
             public string Value { get; set; }
-            public MyString(string value) { Value = value; }
+            //public MyString(string value) { Value = value; }
+            public MyString(string value) => Value = value;
         }
         public static void DictGet()
         {

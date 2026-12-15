@@ -5,8 +5,8 @@ namespace SyntaxDemo
         public static void Menu()
         {
             // Uncomment the test you want to run:
-            Operators.Assignment();
-            //Operators.Bitwise();
+            //Operators.Assignment();
+            Operators.Bitwise();
         }
         public static void Assignment()
         {
@@ -18,6 +18,10 @@ namespace SyntaxDemo
             int y = x = 10; // y = 10, y = x
             Console.WriteLine(x); // 10
             Console.WriteLine(y); // 10
+            int b, c;
+            Console.WriteLine(b = c = 20); // 20
+            Console.WriteLine(b); // 20
+            Console.WriteLine(c); // 20
         }
         public static void Bitwise()
         {
@@ -35,6 +39,7 @@ namespace SyntaxDemo
             Console.WriteLine(Convert.ToString(1U << 32, 2)); // 1
             Console.WriteLine(Convert.ToString(1U >> 1, 2)); // 0
             Console.WriteLine(Convert.ToString(1U >> 2, 2)); // 0
+            Console.WriteLine(Convert.ToString(0b10101010 & 0b00100010 & 0b11001010, 2)); // 10
         }
     }
 }
